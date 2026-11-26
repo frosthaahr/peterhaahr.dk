@@ -148,4 +148,5 @@ footer.site a { color: var(--foreground); }
 .om-cta { padding-top: 4rem; padding-bottom: 4rem; }
 .om-cta a:not(.cta) { color: var(--accent); }
 .about img.om-foto { height: auto; aspect-ratio: 3/2; object-position: 30% 40%; align-self: center; }
-.om-cta p:last-child { opacity: 1; }
+.om-cta p:has(> .cta) { opacity: 1; }
+.om-cta p.om-li { margin-top: 2rem; opacity: .8; }
