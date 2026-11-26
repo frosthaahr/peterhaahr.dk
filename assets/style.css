@@ -131,3 +131,21 @@ footer.site a { color: var(--foreground); }
 .terms section { padding: 0; font-size: 1.125rem; line-height: 1.7; }
 .terms section + section { margin-top: 2.5rem; }
 .terms h2 { font-size: 1.5rem; margin-bottom: 1rem; }
+
+/* Om mig */
+.om-h1 { font-size: 3rem; }
+@media (min-width: 768px) { .om-h1 { font-size: 4.5rem; } }
+.about .txt.lg { align-self: center; }
+.story { max-width: 48rem; margin: 0 auto; padding-top: 4rem; padding-bottom: 5rem; font-size: 1.125rem; line-height: 1.7; }
+.story p + p, .story ul + p, .story p + ul { margin-top: 1rem; }
+.story h2 { font-size: 2rem; margin: 4rem 0 1.5rem; }
+.story h2:first-child { margin-top: 0; }
+.story h3 { font-size: 1.375rem; line-height: 1.1; margin: 2.5rem 0 1rem; }
+.story h3 .yr { font-family: var(--sans); font-size: 1rem; font-weight: 600; color: var(--primary); margin-left: .5rem; }
+.story ul.kvg { list-style: none; border-left: 4px solid var(--primary); padding-left: 1.25rem; }
+.story ul.kvg li + li { margin-top: .25rem; }
+@media (min-width: 768px) { .story h2 { font-size: 2.75rem; } }
+.om-cta { padding-top: 4rem; padding-bottom: 4rem; }
+.om-cta a:not(.cta) { color: var(--accent); }
+.about img.om-foto { height: auto; aspect-ratio: 3/2; object-position: 30% 40%; align-self: center; }
+.om-cta p:last-child { opacity: 1; }
