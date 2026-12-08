@@ -194,3 +194,12 @@ footer.site a { color: var(--foreground); }
 .session-trin li { counter-increment: s; background: var(--card); border: 2px solid var(--border); box-shadow: 6px 6px 0 var(--border); padding: 1.25rem 1.5rem 1.5rem; font-size: 1.125rem; line-height: 1.45; }
 .session-trin li::before { content: counter(s); display: flex; align-items: center; justify-content: center; width: 2.5rem; height: 2.5rem; margin-bottom: .75rem; background: var(--primary); color: var(--primary-foreground); font-family: var(--display); font-size: 1.25rem; }
 .session-slut { margin-top: 2.5rem; font-family: var(--display); text-transform: uppercase; font-size: 1.25rem; }
+
+/* Om mig: resultater */
+.resultater-sek { padding-top: 4rem; }
+.resultater { display: grid; gap: 1.5rem; }
+@media (min-width: 900px) { .resultater { grid-template-columns: repeat(3, 1fr); } }
+.res { background: var(--card); padding: 1.5rem; display: flex; flex-direction: column; }
+.res p { font-size: 1.0625rem; }
+.res .res-tal { font-family: var(--display); text-transform: uppercase; color: var(--primary); font-size: clamp(1.5rem, 6vw, 2rem); line-height: 1.05; margin-bottom: .75rem; }
+.res .res-aar { margin-top: auto; padding-top: 1rem; font-size: .875rem; font-weight: 600; text-transform: uppercase; color: var(--muted-foreground); }
