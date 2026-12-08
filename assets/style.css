@@ -222,3 +222,12 @@ footer.site a { color: var(--foreground); }
 .fakta li { padding: .75rem 0 .75rem 1.75rem; border-bottom: 1px solid oklch(0.18 0.01 60 / .15); position: relative; font-size: 1.0625rem; }
 .fakta li::before { content: "✓"; position: absolute; left: 0; color: var(--primary); font-family: var(--display); }
 .kontakt .pris { margin-top: .5rem; }
+
+/* Duploklodser i forløbskortene */
+.klodser { list-style: none; display: flex; flex-wrap: wrap; gap: .75rem .5rem; margin-top: 1.25rem; padding-top: 6px; }
+.klods { position: relative; background: var(--accent); color: var(--accent-foreground); border: 2px solid var(--border); font-weight: 600; font-size: .875rem; line-height: 1.2; padding: .35rem .65rem .3rem; }
+.klods::before, .klods::after { content: ""; position: absolute; top: -7px; width: 12px; height: 5px; background: var(--accent); border: 2px solid var(--border); border-bottom: none; }
+.klods::before { left: 18%; }
+.klods::after { right: 18%; }
+.card.ink .klods { border-color: var(--accent); background: transparent; color: var(--accent); }
+.card.ink .klods::before, .card.ink .klods::after { background: var(--ink); border-color: var(--accent); }
