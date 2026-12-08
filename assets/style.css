@@ -246,3 +246,21 @@ h3 { font-family: var(--sans); font-weight: 700; font-size: 1.5rem; line-height:
 .meta-label { margin: 1.25rem 0 .1rem; font-size: .9375rem; font-weight: 700; color: var(--steel); }
 .brick.meta { background: var(--navy); color: var(--white); box-shadow: inset 0 -3px 0 var(--navy-deep); }
 .brick.meta::before, .brick.meta::after { background: var(--navy); }
+
+/* Bag samtalen: strøm af spørgsmål */
+.meta-label a { color: var(--steel); text-decoration: underline; text-underline-offset: 4px; }
+.stream { display: flex; overflow: hidden; margin: 2.5rem 0; padding: .5rem 0; -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
+.stream-row { display: flex; flex: none; gap: .75rem; padding-right: .75rem; animation: stream 60s linear infinite; }
+.stream:hover .stream-row { animation-play-state: paused; }
+.stream .brick.meta { background: #1F3554; box-shadow: inset 0 -3px 0 var(--navy-deep); font-size: 1.0625rem; padding: .7rem 1rem .75rem; white-space: nowrap; }
+.stream .brick.meta::before, .stream .brick.meta::after { background: #1F3554; }
+@keyframes stream { to { transform: translateX(-100%); } }
+@media (prefers-reduced-motion: reduce) {
+  .stream { -webkit-mask-image: none; mask-image: none; }
+  .stream-row { animation: none; flex-wrap: wrap; flex: 1; padding-left: var(--pad); }
+  .stream-row[aria-hidden] { display: none; }
+}
+.prio { display: grid; gap: 2.5rem; }
+@media (min-width: 800px) { .prio { grid-template-columns: 1fr 1fr; gap: 4rem; } }
+.prio h3 { color: var(--duplo); margin-bottom: .75rem; }
+.prio li { padding: .7rem 0; border-top: 1px solid rgba(255,255,255,.16); color: #D6DEE8; }
