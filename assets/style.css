@@ -203,3 +203,16 @@ footer.site a { color: var(--foreground); }
 .res p { font-size: 1.0625rem; }
 .res .res-tal { font-family: var(--display); text-transform: uppercase; color: var(--primary); font-size: clamp(1.5rem, 6vw, 2rem); line-height: 1.05; margin-bottom: .75rem; }
 .res .res-aar { margin-top: auto; padding-top: 1rem; font-size: .875rem; font-weight: 600; text-transform: uppercase; color: var(--muted-foreground); }
+
+/* Om mig: passer vi sammen */
+.match { display: grid; gap: 1.5rem; }
+@media (min-width: 800px) { .match { grid-template-columns: 1fr 1fr; } }
+.match > div { border: 2px solid var(--border); padding: 1.5rem; }
+.match-ja { background: var(--card); box-shadow: 6px 6px 0 var(--border); }
+.match h3 { font-size: 1.5rem; margin-bottom: 1rem; }
+.match ul { list-style: none; }
+.match li { font-size: 1.125rem; padding: .6rem 0 .6rem 2rem; border-top: 1px solid oklch(0.18 0.01 60 / .15); position: relative; }
+.match li::before { position: absolute; left: 0; top: .55rem; font-family: var(--display); }
+.match-ja li::before { content: "✓"; color: var(--primary); }
+.match-nej li::before { content: "✕"; color: var(--muted-foreground); }
+.match-nej { color: var(--muted-foreground); }
