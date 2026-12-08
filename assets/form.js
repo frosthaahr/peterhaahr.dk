@@ -36,17 +36,25 @@
     data._template = "table";
     data._replyto = data.email;
 
+    // FormSubmit kan være lang tid om at svare. Takbeskeden vises, så snart svaret er kommet,
+    // eller efter 3 sekunder. Sendingen kører videre (keepalive), også hvis siden lukkes.
+    // Formularen sendes urlencoded, så browseren ikke skal lave en preflight først.
+    var done = false, shown = false;
+    function showThanks() { if (shown) return; shown = true; form.hidden = true; thanks.hidden = false; }
+    function showError() {
+      if (shown) { shown = false; thanks.hidden = true; form.hidden = false; }
+      err.hidden = false; btn.disabled = false; btn.textContent = "Ønsk en samtale";
+    }
+    setTimeout(function () { if (!done) showThanks(); }, 3000);
+
     fetch(ENDPOINT, {
       method: "POST",
-      headers: { "Content-Type": "application/json", Accept: "application/json" },
-      body: JSON.stringify(data)
+      keepalive: true,
+      headers: { Accept: "application/json" },
+      body: new URLSearchParams(data)
     })
       .then(function (r) { return r.json().then(function (j) { if (!r.ok || String(j.success) === "false") throw new Error(j.message); }); })
-      .then(function () { form.hidden = true; thanks.hidden = false; })
-      .catch(function () {
-        err.hidden = false;
-        btn.disabled = false;
-        btn.textContent = "Ønsk en samtale";
-      });
+      .then(function () { done = true; showThanks(); })
+      .catch(function () { done = true; showError(); });
   });
 })();
