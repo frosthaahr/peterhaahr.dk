@@ -240,3 +240,4 @@ h3 { font-family: var(--sans); font-weight: 700; font-size: 1.5rem; line-height:
 .kunder { margin-top: 4.5rem; padding-top: 2rem; border-top: 1px solid var(--line); }
 .kunder ul { display: flex; flex-wrap: wrap; gap: .75rem 2.75rem; margin-top: 1rem; }
 .kunder li { font-family: var(--display); font-weight: 800; text-transform: uppercase; font-size: clamp(1.5rem, 3vw, 2.25rem); color: #8C97A5; line-height: 1; }
+.circus-photo img { object-position: 70% 40%; }
