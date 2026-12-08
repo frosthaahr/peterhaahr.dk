@@ -162,3 +162,9 @@ footer.site a { color: var(--foreground); }
 .about img.om-foto { height: auto; aspect-ratio: 3/2; object-position: 30% 40%; align-self: center; }
 .om-cta p:has(> .cta) { opacity: 1; }
 .om-cta p.om-li { margin-top: 2rem; opacity: .8; }
+
+/* Pris ved forløbene */
+.pris { border-left: 4px solid var(--primary); padding-left: 1.25rem; max-width: 48rem; }
+.pris .pris-tal { font-size: 1.5rem; }
+.pris p + p { margin-top: .75rem; }
+.pris .cta { margin-top: .75rem; }
