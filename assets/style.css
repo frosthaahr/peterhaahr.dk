@@ -168,3 +168,13 @@ footer.site a { color: var(--foreground); }
 .pris .pris-tal { font-size: 1.5rem; }
 .pris p + p { margin-top: .75rem; }
 .pris .cta { margin-top: .75rem; }
+
+/* Kan du / vil du / gør du + første session */
+.kvg-grid { display: grid; gap: 2.5rem; align-items: start; }
+@media (min-width: 900px) { .kvg-grid { grid-template-columns: 1fr 1fr; gap: 3rem; } }
+.kvg { margin-top: 1.5rem; border-top: 2px solid; }
+.kvg > div { display: grid; gap: .25rem 1.5rem; padding: 1rem 0; border-bottom: 2px solid; }
+@media (min-width: 600px) { .kvg > div { grid-template-columns: 9rem 1fr; align-items: baseline; } }
+.kvg dt { font-family: var(--display); text-transform: uppercase; font-size: 1.375rem; line-height: 1.1; }
+.kvg dd { font-size: 1.125rem; }
+.kvg-grid .card h3 { margin-bottom: 1rem; }
