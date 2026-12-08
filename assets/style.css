@@ -241,3 +241,8 @@ h3 { font-family: var(--sans); font-weight: 700; font-size: 1.5rem; line-height:
 .kunder ul { display: flex; flex-wrap: wrap; gap: .75rem 2.75rem; margin-top: 1rem; }
 .kunder li { font-family: var(--display); font-weight: 800; text-transform: uppercase; font-size: clamp(1.5rem, 3vw, 2.25rem); color: #8C97A5; line-height: 1; }
 .circus-photo img { object-position: 70% 40%; }
+
+/* Metalaget: det der foregår bag samtalen */
+.meta-label { margin: 1.25rem 0 .1rem; font-size: .9375rem; font-weight: 700; color: var(--steel); }
+.brick.meta { background: var(--navy); color: var(--white); box-shadow: inset 0 -3px 0 var(--navy-deep); }
+.brick.meta::before, .brick.meta::after { background: var(--navy); }
