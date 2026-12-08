@@ -231,3 +231,11 @@ footer.site a { color: var(--foreground); }
 .klods::after { right: 18%; }
 .card.ink .klods { border-color: var(--accent); background: transparent; color: var(--accent); }
 .card.ink .klods::before, .card.ink .klods::after { background: var(--ink); border-color: var(--accent); }
+
+/* Salgsanalysen */
+@media (min-width: 1100px) { .trin.trin-5 { grid-template-columns: repeat(5, 1fr); } }
+.analyse-ud h3 { font-size: clamp(1.375rem, 5vw, 1.75rem); color: var(--accent); margin-bottom: .75rem; }
+.analyse-ud p { font-size: 1.125rem; }
+.analyse-teaser { background: var(--accent); margin-top: 3rem; }
+.analyse-teaser .eyebrow { color: var(--foreground); }
+.analyse-teaser p.lg { max-width: 48rem; }
