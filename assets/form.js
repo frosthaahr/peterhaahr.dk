@@ -3,7 +3,7 @@
 (function () {
   var ENDPOINT = "https://formsubmit.co/ajax/salg@peterhaahr.dk";
 
-  document.getElementById("year").textContent = new Date().getFullYear();
+  var y = document.getElementById("year"); if (y) y.textContent = new Date().getFullYear();
 
   function leadSource() {
     var p = new URLSearchParams(window.location.search);
@@ -46,7 +46,7 @@
       .catch(function () {
         err.hidden = false;
         btn.disabled = false;
-        btn.textContent = "Ønsk en samtale →";
+        btn.textContent = "Ønsk en samtale";
       });
   });
 })();
