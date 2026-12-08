@@ -264,3 +264,40 @@ h3 { font-family: var(--sans); font-weight: 700; font-size: 1.5rem; line-height:
 @media (min-width: 800px) { .prio { grid-template-columns: 1fr 1fr; gap: 4rem; } }
 .prio h3 { color: var(--duplo); margin-bottom: .75rem; }
 .prio li { padding: .7rem 0; border-top: 1px solid rgba(255,255,255,.16); color: #D6DEE8; }
+
+/* Klodser: klikbare, med tegnet byggeklods */
+.klodser { display: grid; gap: .25rem 1.5rem; }
+@media (min-width: 640px) { .klodser { grid-template-columns: 1fr 1fr; } }
+.klodser details { border-bottom: 1px solid var(--line); }
+.klodser summary { list-style: none; display: flex; align-items: center; gap: .75rem; padding: .65rem 0; cursor: pointer; font-weight: 700; font-size: 1.0625rem; }
+.klodser summary::-webkit-details-marker { display: none; }
+.klodser summary::after { content: "+"; margin-left: auto; font-weight: 500; font-size: 1.375rem; line-height: 1; color: var(--steel); transition: transform .2s; }
+.klodser details[open] summary::after { transform: rotate(45deg); }
+.klodser summary:hover span { text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--duplo); text-decoration-thickness: 2px; }
+.klodser .ico { flex: none; width: 30px; height: 26px; }
+.klodser p { padding: 0 0 .9rem 2.6rem; color: var(--steel); font-size: 1rem; }
+.leder .klodser details { border-color: rgba(255,255,255,.16); }
+.leder .klodser p, .leder .klodser summary::after { color: #A9B6C6; }
+@media (prefers-reduced-motion: reduce) { .klodser summary::after { transition: none; } }
+
+/* Strømmen: rene chips i stedet for klodser */
+.chip { flex: none; white-space: nowrap; font-weight: 500; font-size: 1.0625rem; padding: .65rem 1.1rem; border: 1.5px solid rgba(255,200,20,.55); color: var(--white); border-radius: 999px; }
+
+/* Tårnet af klodser i hvert forløb */
+.tower { margin-top: 1.75rem; }
+.tower-svg { width: 170px; height: auto; overflow: visible; }
+.tb { cursor: pointer; transition: transform .25s ease, opacity .25s ease; }
+.tb polygon, .tb ellipse, .tb rect { transition: filter .25s ease; }
+.js .tower .tb { opacity: 0; transform: translateY(-60px); }
+.js .tower.in .tb { animation: drop .55s cubic-bezier(.25, 1.5, .55, 1) forwards; animation-delay: calc(var(--i) * 110ms); }
+@keyframes drop { 0% { opacity: 0; transform: translateY(-60px); } 60% { opacity: 1; } 100% { opacity: 1; transform: translateY(0); } }
+.tower.has-on .tb { opacity: .35; }
+.tower.has-on .tb.on { opacity: 1; transform: translateX(34px); }
+.js .tower.in.has-on .tb { animation: none; }
+.js .tower.in.has-on .tb:not(.on) { opacity: .35; transform: none; }
+.js .tower.in.has-on .tb.on { opacity: 1; transform: translateX(34px); }
+@media (max-width: 899px) { .tower { display: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .js .tower .tb, .js .tower.in .tb { opacity: 1; transform: none; animation: none; }
+  .tb { transition: none; }
+}
