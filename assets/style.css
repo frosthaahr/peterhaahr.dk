@@ -328,3 +328,14 @@ h3 { font-family: var(--sans); font-weight: 700; font-size: 1.5rem; line-height:
 .kasse-bund { margin-top: 1.25rem; padding-top: 1rem; border-top: 1px solid var(--line); font-size: 1rem; color: var(--steel); }
 .kasse-bund b { color: var(--navy); }
 .forloeb-head .stack p:not(.lead) { color: var(--steel); }
+
+/* Fire store klodser pr. forløb */
+.klodser-4 summary { font-size: 1.1875rem; padding: .8rem 0; }
+.klodser-4 .ico { width: 36px; height: 31px; }
+.klodser-4 ul { padding: 0 0 1rem 2.95rem; }
+.klodser-4 ul li { font-size: 1rem; color: var(--steel); padding: .3rem 0; }
+.klodser-4 ul b { color: var(--navy); margin-right: .25rem; }
+.klodser-4 p { padding-left: 2.95rem; }
+.leder .klodser-4 ul li { color: #A9B6C6; }
+.leder .klodser-4 ul b { color: var(--white); }
+.tower-svg { width: 190px; }
