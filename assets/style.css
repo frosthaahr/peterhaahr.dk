@@ -216,3 +216,9 @@ footer.site a { color: var(--foreground); }
 .match-ja li::before { content: "✓"; color: var(--primary); }
 .match-nej li::before { content: "✕"; color: var(--muted-foreground); }
 .match-nej { color: var(--muted-foreground); }
+
+/* Kontakt: fakta */
+.fakta { list-style: none; margin-top: 2rem; border-top: 2px solid; }
+.fakta li { padding: .75rem 0 .75rem 1.75rem; border-bottom: 1px solid oklch(0.18 0.01 60 / .15); position: relative; font-size: 1.0625rem; }
+.fakta li::before { content: "✓"; position: absolute; left: 0; color: var(--primary); font-family: var(--display); }
+.kontakt .pris { margin-top: .5rem; }
