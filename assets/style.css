@@ -339,3 +339,14 @@ h3 { font-family: var(--sans); font-weight: 700; font-size: 1.5rem; line-height:
 .leder .klodser-4 ul li { color: #A9B6C6; }
 .leder .klodser-4 ul b { color: var(--white); }
 .tower-svg { width: 190px; }
+
+/* FAQ (forsiden) */
+.faq { margin-top: 1.5rem; max-width: 46rem; border-top: 1px solid var(--line); }
+.faq details { border-bottom: 1px solid var(--line); }
+.faq summary { list-style: none; display: flex; align-items: center; gap: .75rem; padding: .9rem 0; cursor: pointer; font-weight: 700; font-size: 1.125rem; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; margin-left: auto; font-weight: 500; font-size: 1.375rem; line-height: 1; color: var(--steel); transition: transform .2s; }
+.faq details[open] summary::after { transform: rotate(45deg); }
+.faq summary:hover span { text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--duplo); text-decoration-thickness: 2px; }
+.faq p { padding: 0 0 1rem; max-width: 40rem; }
+@media (prefers-reduced-motion: reduce) { .faq summary::after { transition: none; } }
